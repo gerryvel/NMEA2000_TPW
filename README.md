@@ -63,7 +63,7 @@ Its the same wiring and PCB with BD Sensor, you can leave out unnecessary compon
 ## PCB
 
 <img width="1395" height="919" alt="grafik" src="https://github.com/user-attachments/assets/d976ad18-e240-4dbf-b75b-effcf7302043" />
-<img width="1160" height="773" alt="grafik" src="https://github.com/user-attachments/assets/34ed084e-6f81-4a3e-bd95-f52bfd55db79" />
+<img width="1395" height="919" alt="grafik" src="https://github.com/user-attachments/assets/1a385156-ead9-43c8-be69-dd8aef477dcc" />
 
 Aisler PCB Layout [link](https://aisler.net/p/NZFHAMAJ)
 
